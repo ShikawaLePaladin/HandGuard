@@ -1,0 +1,12 @@
+## Interface: 11200
+## Title: HandGuard |cff33ff88v1.0|r
+## Notes: Paladin external cooldown coordinator - request BoP / BoF / Divine Intervention with one click
+## Author: Shikawa & Claude
+## SavedVariablesPerCharacter: HandGuardDB
+utils.lua
+core.lua
+cdtracker.lua
+sync.lua
+ui_requester.lua
+ui_paladin.lua
+options.lua

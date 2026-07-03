@@ -1,0 +1,11 @@
+<Bindings>
+  <Binding name="HANDGUARD_BOP" header="HANDGUARD">
+    HandGuard.RequestSpell("BOP")
+  </Binding>
+  <Binding name="HANDGUARD_BOF">
+    HandGuard.RequestSpell("BOF")
+  </Binding>
+  <Binding name="HANDGUARD_DI">
+    HandGuard.RequestSpell("DI")
+  </Binding>
+</Bindings>
