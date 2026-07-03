@@ -15,6 +15,14 @@ their current target**.
 > **SuperWoW**, **UnitXP SP3** and **Nampower**, and pure-1.12 fallbacks for
 > everything.
 
+## 📸 Preview
+
+![HandGuard in action](screenshots/handguard-ui.webp)
+
+*The paladin alert with its pulsing **CAST** button, the requester tooltip with
+live per-paladin cooldowns, the 3-icon request bar with ready-count badges, and
+the options panel showing the detected client extensions.*
+
 ---
 
 ## ✨ Features
